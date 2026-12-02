@@ -1,0 +1,29 @@
+/* Mobile polish. Selectors are one level more specific so they win over index.css. */
+html, body { -webkit-tap-highlight-color: transparent; }
+body { overflow-x: clip; }
+@media (max-width: 760px) {
+  .hero { min-height: 100svh; }
+  .hero .nav { padding: 18px max(20px, env(safe-area-inset-left)); }
+  .hero .hero-body { padding: 0 max(22px, env(safe-area-inset-left)) 96px; }
+  .hero h1 { font-size: clamp(2.4rem, 12vw, 3.6rem); line-height: 1.02; }
+  .hero .sub { font-size: 1.02rem; margin: 20px 0 28px; }
+  .hero .cta { padding: 15px 26px; }
+  .sec { padding-top: 84px; }
+  .title { margin-bottom: 28px; }
+  .card { padding: 22px; border-radius: 18px; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  .card h3 { font-size: 2rem; }
+  .lk { padding: 11px 16px; }
+  .tl { padding-left: 30px; }
+  .tl-item { padding-bottom: 30px; }
+  .chip { padding: 10px 18px; }
+  .chain-canvas { height: 260px; }
+  .contact { padding-top: 110px; }
+  .c-row { flex-direction: column; align-items: stretch; max-width: 340px; margin: 0 auto; }
+  .btn { text-align: center; padding: 15px 24px; }
+}
+@media (max-width: 400px) { .pill { font-size: 0.78rem; } }
+/* touch screens have no hover, so skip hover-only motion */
+@media (hover: none) {
+  .card:hover { transform: none; box-shadow: none; }
+  a.btn:hover, button.btn:hover, .fab:hover { transform: none; }
+}

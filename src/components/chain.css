@@ -1,0 +1,5 @@
+.chain .lead { color: var(--mute); max-width: 36em; margin: -24px 0 28px; }
+.chain-canvas { height: min(46vw, 380px); min-height: 260px; border-radius: 24px; border: 1px solid rgba(255, 255, 255, 0.1); background: radial-gradient(60% 80% at 50% 50%, rgba(90, 105, 255, 0.2), transparent 70%), rgba(255, 255, 255, 0.025); overflow: hidden; cursor: grab; }
+/* needed for smooth scrolling (Lenis) */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
